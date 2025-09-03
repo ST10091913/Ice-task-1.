@@ -1,0 +1,14 @@
+C:\Users\DORIAN\Downloads\Exercise4\bin\Debug\net8.0\Exercise4.exe
+C:\Users\DORIAN\Downloads\Exercise4\bin\Debug\net8.0\Exercise4.deps.json
+C:\Users\DORIAN\Downloads\Exercise4\bin\Debug\net8.0\Exercise4.runtimeconfig.json
+C:\Users\DORIAN\Downloads\Exercise4\bin\Debug\net8.0\Exercise4.dll
+C:\Users\DORIAN\Downloads\Exercise4\bin\Debug\net8.0\Exercise4.pdb
+C:\Users\DORIAN\Downloads\Exercise4\obj\Debug\net8.0\Exercise4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DORIAN\Downloads\Exercise4\obj\Debug\net8.0\Exercise4.AssemblyInfoInputs.cache
+C:\Users\DORIAN\Downloads\Exercise4\obj\Debug\net8.0\Exercise4.AssemblyInfo.cs
+C:\Users\DORIAN\Downloads\Exercise4\obj\Debug\net8.0\Exercise4.csproj.CoreCompileInputs.cache
+C:\Users\DORIAN\Downloads\Exercise4\obj\Debug\net8.0\Exercise4.dll
+C:\Users\DORIAN\Downloads\Exercise4\obj\Debug\net8.0\refint\Exercise4.dll
+C:\Users\DORIAN\Downloads\Exercise4\obj\Debug\net8.0\Exercise4.pdb
+C:\Users\DORIAN\Downloads\Exercise4\obj\Debug\net8.0\Exercise4.genruntimeconfig.cache
+C:\Users\DORIAN\Downloads\Exercise4\obj\Debug\net8.0\ref\Exercise4.dll
